@@ -1,5 +1,7 @@
 # SwiftRndCompanion
 
+> **Status, December 2026: parked and archived.** SwiftRndCompanion tried following a Cymaforma RND Synth, sending it seeds and keeping the ones worth keeping. As this README says, it was never run against the hardware. The companion continues in [rnd-companion](https://github.com/Enkerli/rnd-companion). The Swift line (`enkerli-swift` and the plugins built on it) was written on 5 and 6 September 2026 and parked on 13 December 2026, while the suite's plugin work went on in its JUCE and DPF builds. The repository itself doesn't record why work stopped after September.
+
 An iOS/macOS **AUv3 MIDI processor** (`aumi RnCo`) that follows a
 [Cymaforma RND Synth](https://www.cymaforma.com/rnd-synth), sends it patch
 seeds, and keeps a curated library of the ones worth remembering.
